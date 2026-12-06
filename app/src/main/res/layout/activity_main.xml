@@ -78,10 +78,10 @@
             android:textSize="16sp" />
 
         <EditText
-            android:autofillHints="password"
             android:id="@+id/etPassword"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:autofillHints="password"
             android:hint="@string/at_least_6_characters"
             android:inputType="textPassword"
             android:padding="12dp" />
@@ -96,10 +96,10 @@
             android:textSize="16sp" />
 
         <EditText
-            android:autofillHints="password"
             android:id="@+id/etConfirmPassword"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:autofillHints="password"
             android:hint="@string/re_enter_password"
             android:inputType="textPassword"
             android:padding="12dp" />
