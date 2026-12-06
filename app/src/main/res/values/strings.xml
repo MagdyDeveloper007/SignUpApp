@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Sign-UpApp</string>
+    <string name="create_account">Create Account</string>
+    <string name="sign_up_to_get_started">Sign up to get started</string>
+    <string name="full_name">Full Name</string>
+    <string name="e_g_magdy_mohamed">e.g. Magdy Mohamed</string>
+    <string name="email">Email</string>
+    <string name="at_least_6_characters">At least 6 characters</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="re_enter_password">Re-enter password</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="e_g_test_pynexia_com">e.g. test@pynexia.com</string>
+</resources>
