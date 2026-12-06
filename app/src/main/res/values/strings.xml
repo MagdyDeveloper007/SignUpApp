@@ -11,4 +11,8 @@
     <string name="re_enter_password">Re-enter password</string>
     <string name="sign_up">Sign Up</string>
     <string name="e_g_test_pynexia_com">e.g. test@pynexia.com</string>
+    <string name="account_created">Account Created!</string>
+    <string name="welcome_to_pynexia">Welcome to Pynexia</string>
+    <string name="hello_format">Hello, %1$s\n%2$s</string>
+    <string name="user_default">User</string>
 </resources>
